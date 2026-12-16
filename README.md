@@ -1,11 +1,11 @@
-<div align="center">
+# MAO AI DUBBING STUDIO
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Professional AI Video Dubbing, Voice Translation, and Subtitle Studio with Khmer & English localization.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Features
+- **Video Upload & Gallery Integration**: Support MP4, MKV, MOV, and WebM video files.
+- **Speech Recognition & Translation**: Auto-detect source language and translate into Khmer and English.
+- **AI Voice Studio**: Piper & Coqui TTS adapters, character voice manager (1-4), speech speed and volume tuning.
+- **Video Dubbing & Multitrack Timeline**: Video track, original audio, Khmer dubbed audio, subtitles, and FFmpeg mixing.
+- **Export & Download Manager**: 1080p Full HD, 4K, 720p HD, MP4 export, subtitle burn-in, and download manager.
+- **AI Story Summarizer**: Long story summarization and character script generation.
